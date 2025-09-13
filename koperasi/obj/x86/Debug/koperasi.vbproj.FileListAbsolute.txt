@@ -1,0 +1,128 @@
+C:\Egga\Latihan5\Baru\koperasi\koperasi\bin\Debug\koperasi.exe
+C:\Egga\Latihan5\Baru\koperasi\koperasi\bin\Debug\koperasi.pdb
+C:\Egga\Latihan5\Baru\koperasi\koperasi\bin\Debug\koperasi.xml
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\koperasi.Form1.resources
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\koperasi.Resources.resources
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\GenerateResource-ResGen.read.1.tlog
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\GenerateResource-ResGen.write.1.tlog
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\koperasi.exe
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\koperasi.xml
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\koperasi.pdb
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\koperasi.Form2.resources
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\koperasi.Form3.resources
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\koperasi.Form4.resources
+C:\Egga\Latihan5\Baru\koperasi\koperasi\bin\Debug\koperasi.exe.config
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\GenerateResource-ResGen.read.6.tlog
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\GenerateResource.write.306.tlog
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\GenerateResource.write.399.tlog
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\GenerateResource.write.400.tlog
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\GenerateResource.write.426.tlog
+C:\Egga\Latihan5\Baru\koperasi\koperasi\obj\x86\Debug\koperasi.Form5.resources
+G:\koperasi\koperasi\bin\Debug\koperasi.exe.config
+G:\koperasi\koperasi\obj\x86\Debug\koperasi.exe
+G:\koperasi\koperasi\obj\x86\Debug\koperasi.xml
+G:\koperasi\koperasi\obj\x86\Debug\koperasi.pdb
+G:\koperasi\koperasi\bin\Debug\koperasi.exe
+G:\koperasi\koperasi\bin\Debug\koperasi.pdb
+G:\koperasi\koperasi\bin\Debug\koperasi.xml
+G:\koperasi\koperasi\obj\x86\Debug\ResolveAssemblyReference.cache
+G:\koperasi\koperasi\obj\x86\Debug\koperasi.Form1.resources
+G:\koperasi\koperasi\obj\x86\Debug\koperasi.Form2.resources
+G:\koperasi\koperasi\obj\x86\Debug\koperasi.Form3.resources
+G:\koperasi\koperasi\obj\x86\Debug\koperasi.Form4.resources
+G:\koperasi\koperasi\obj\x86\Debug\koperasi.Form5.resources
+G:\koperasi\koperasi\obj\x86\Debug\koperasi.Resources.resources
+G:\koperasi\koperasi\obj\x86\Debug\GenerateResource-ResGen.read.1.tlog
+G:\koperasi\koperasi\obj\x86\Debug\GenerateResource-ResGen.read.6.tlog
+G:\koperasi\koperasi\obj\x86\Debug\GenerateResource-ResGen.write.1.tlog
+G:\koperasi\koperasi\obj\x86\Debug\GenerateResource.write.306.tlog
+G:\koperasi\koperasi\obj\x86\Debug\GenerateResource.write.399.tlog
+G:\koperasi\koperasi\obj\x86\Debug\GenerateResource.write.400.tlog
+G:\koperasi\koperasi\obj\x86\Debug\GenerateResource.write.426.tlog
+D:\Ega SKRIPSI\koperasi\koperasi\bin\Debug\koperasi.exe.config
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.exe
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.xml
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.pdb
+D:\Ega SKRIPSI\koperasi\koperasi\bin\Debug\koperasi.exe
+D:\Ega SKRIPSI\koperasi\koperasi\bin\Debug\koperasi.pdb
+D:\Ega SKRIPSI\koperasi\koperasi\bin\Debug\koperasi.xml
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Form1.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Form2.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Form3.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Form4.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Form6.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Resources.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\GenerateResource-ResGen.read.1.tlog
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\GenerateResource-ResGen.write.1.tlog
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Form7.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Form8.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Form9.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Form10.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Form11.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Form12.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Form13.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Form14.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\GenerateResource.write.1297.tlog
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Login.resources
+C:\Users\Public\Documents\koperasi\koperasi\bin\Debug\koperasi.exe.config
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.exe
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.xml
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.pdb
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.Form1.resources
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.Form10.resources
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.Form11.resources
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.Form12.resources
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.Form13.resources
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.Form14.resources
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.Form2.resources
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.Form3.resources
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.Form4.resources
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.Form6.resources
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.Form7.resources
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.Form8.resources
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.Form9.resources
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.Login.resources
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\koperasi.Resources.resources
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\GenerateResource-ResGen.read.1.tlog
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\GenerateResource-ResGen.write.1.tlog
+C:\Users\Public\Documents\koperasi\koperasi\obj\x86\Debug\GenerateResource.write.1297.tlog
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.dataadmin.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.CetakLaporan.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.LapSimpananPoko.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Proses.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\GenerateResource.write.545.tlog
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\GenerateResource.write.715.tlog
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\GenerateResource.read.985.tlog
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\GenerateResource.write.985.tlog
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.LapSimpananWajib.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Proses1.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.LapSimpananManasuka.resources
+D:\Ega SKRIPSI\koperasi\koperasi\obj\x86\Debug\koperasi.Proses2.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.vbproj.AssemblyReference.cache
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.dataadmin.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Form10.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Form11.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Form12.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Form13.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Form14.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Form3.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Form4.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Form6.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Form7.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Form8.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Form9.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.CetakLaporan.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.LapSimpananManasuka.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.LapSimpananPoko.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.LapSimpananWajib.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Proses.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Proses1.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Proses2.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Login.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.Resources.resources
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.vbproj.GenerateResource.cache
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.xml
+D:\02. PERSONAL\01. DATA DOWNLOAD TOSHIBA\02. personal\UKA-UKA\Data Penting\Data 2\Data Flashdisk 8GB\koperasi\koperasi\obj\x86\Debug\koperasi.pdb

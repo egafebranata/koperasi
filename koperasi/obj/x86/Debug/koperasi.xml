@@ -1,0 +1,340 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+koperasi
+</name>
+</assembly>
+<members>
+<member name="T:koperasi.koperasiDataSet1.adminDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet1.adminRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet1.adminRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:koperasi.koperasiDataSet1">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet1TableAdapters.adminTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:koperasi.koperasiDataSet1TableAdapters.TableAdapterManager.UpdateUpdatedRows(koperasi.koperasiDataSet1,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:koperasi.koperasiDataSet1TableAdapters.TableAdapterManager.UpdateInsertedRows(koperasi.koperasiDataSet1,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:koperasi.koperasiDataSet1TableAdapters.TableAdapterManager.UpdateDeletedRows(koperasi.koperasiDataSet1,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:koperasi.koperasiDataSet1TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:koperasi.koperasiDataSet1TableAdapters.TableAdapterManager.UpdateAll(koperasi.koperasiDataSet1)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet1TableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:koperasi.koperasiDataSet1TableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:koperasi.koperasiDataSet1TableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:koperasi.koperasiDataSet.adminDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet.adminRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet.adminRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:koperasi.koperasiDataSet">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:koperasi.koperasiDataSetTableAdapters.adminTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:koperasi.koperasiDataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(koperasi.koperasiDataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:koperasi.koperasiDataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(koperasi.koperasiDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:koperasi.koperasiDataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(koperasi.koperasiDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:koperasi.koperasiDataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:koperasi.koperasiDataSetTableAdapters.TableAdapterManager.UpdateAll(koperasi.koperasiDataSet)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:koperasi.koperasiDataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:koperasi.koperasiDataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:koperasi.koperasiDataSetTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.adminDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.anggotaDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.dataadminDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.lunasDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.pembayaranDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.pinjamanDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.simpananmanasukaDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.simpananpokoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.simpananwajibDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.totalsimpananDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.view_periode2DataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.adminRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.anggotaRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.dataadminRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.lunasRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.pembayaranRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.pinjamanRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.simpananmanasukaRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.simpananpokoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.simpananwajibRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.totalsimpananRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.view_periode2Row">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.adminRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.anggotaRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.dataadminRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.lunasRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.pembayaranRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.pinjamanRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.simpananmanasukaRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.simpananpokoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.simpananwajibRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.totalsimpananRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21.view_periode2RowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21TableAdapters.adminTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21TableAdapters.anggotaTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21TableAdapters.dataadminTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21TableAdapters.lunasTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21TableAdapters.pembayaranTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21TableAdapters.pinjamanTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21TableAdapters.simpananmanasukaTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21TableAdapters.simpananpokoTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21TableAdapters.simpananwajibTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21TableAdapters.totalsimpananTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21TableAdapters.view_periode2TableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:koperasi.koperasiDataSet21TableAdapters.TableAdapterManager.UpdateUpdatedRows(koperasi.koperasiDataSet21,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:koperasi.koperasiDataSet21TableAdapters.TableAdapterManager.UpdateInsertedRows(koperasi.koperasiDataSet21,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:koperasi.koperasiDataSet21TableAdapters.TableAdapterManager.UpdateDeletedRows(koperasi.koperasiDataSet21,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:koperasi.koperasiDataSet21TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:koperasi.koperasiDataSet21TableAdapters.TableAdapterManager.UpdateAll(koperasi.koperasiDataSet21)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21TableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21TableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:koperasi.koperasiDataSet21TableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="P:koperasi.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:koperasi.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="T:koperasi.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+</members>
+</doc>
